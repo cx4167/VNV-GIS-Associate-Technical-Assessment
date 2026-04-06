@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Kunukuntla_Revised Site_boundary.kml</name>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_ylw-pushpin">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>00ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>00ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Placemark>
+		<name>Kunukuntla_Revised Site_boundary</name>
+		<styleUrl>#msn_ylw-pushpin</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						77.98026354266422,15.21587586828406,0 78.00795442435506,15.22494555075784,0 78.05424140535239,15.23950716149258,0 78.0526747837153,15.24155986756556,0 78.05002069661565,15.24328544860236,0 78.04405030863973,15.24818690332875,0 78.03914323957643,15.24997262622586,0 78.03017980496914,15.25166555733054,0 78.0255036218043,15.25233321780457,0 78.02315211428903,15.25108697303776,0 78.01988998364094,15.25151103784932,0 78.01855134349358,15.25115615784951,0 78.01539732795565,15.2483939500676,0 78.01044798493338,15.24657809126741,0 78.00742562319176,15.24655283456914,0 78.00234284610127,15.24748310964453,0 78.00153663339719,15.2479158331267,0 77.9830597240919,15.24108590143058,0 77.98200551214978,15.23814946946509,0 77.98372783269353,15.23521673621659,0 77.98499911440106,15.23560242760202,0 77.99970236845839,15.23673665903226,0 78.0038109453421,15.23432608971098,0 78.00360836349519,15.23348989786055,0 77.99825885234742,15.23133296195408,0 77.99757842700559,15.22986039698797,0 77.96606098084473,15.21884814528849,0 77.97085492988283,15.21205172993515,0 77.98026354266422,15.21587586828406,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1094"></atom:link>
+	</Placemark>
+</Document>
+</kml>
